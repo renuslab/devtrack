@@ -1,2 +1,38 @@
 [
+    {
+        "id": 1,
+        "title": "Login button not working on mobile",
+        "description": "Users on iOS 17 cannot tap the login button",
+        "status": "open",
+        "priority": "critical",
+        "reporter_id": 1,
+        "created_at": "2026-12-03T06:23:09"
+    },
+    {
+        "id": 2,
+        "title": "Footer image is not loading",
+        "description": "Users are not able to see the footer image",
+        "status": "open",
+        "priority": "medium",
+        "reporter_id": 4,
+        "created_at": "2026-12-03T06:28:10"
+    },
+    {
+        "id": 3,
+        "title": "Content overlap",
+        "description": "Data overlapping in the content section, Users are not able to read",
+        "status": "open",
+        "priority": "medium",
+        "reporter_id": 2,
+        "created_at": "2026-12-03T06:31:44"
+    },
+    {
+        "id": 4,
+        "title": "Broken container",
+        "description": "Container image is not able to use, blocker for developers",
+        "status": "open",
+        "priority": "high",
+        "reporter_id": 3,
+        "created_at": "2026-12-03T06:34:35"
+    }
 ]

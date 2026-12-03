@@ -1,2 +1,26 @@
 [
+    {
+        "id": 1,
+        "name": "John Smith",
+        "email": "john@example.com",
+        "team": "backend"
+    },
+    {
+        "id": 2,
+        "name": "Mark Don",
+        "email": "mark@example.com",
+        "team": "frontend"
+    },
+    {
+        "id": 3,
+        "name": "Don Write",
+        "email": "don@example.com",
+        "team": "devops"
+    },
+    {
+        "id": 4,
+        "name": "Steve John",
+        "email": "steve@example.com",
+        "team": "backend"
+    }
 ]
